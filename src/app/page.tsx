@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import FacilityGallery from "@/components/FacilityGallery";
 import PricingPackages from "@/components/PricingPackages";
+import { ChristmasHeroBadge, SantaHat } from "@/components/ChristmasTheme";
 import { WHATSAPP_LINKS, getServiceQuotationUrl, GOOGLE_MAPS_KOSGAMA_URL } from "@/constants/whatsapp";
 
 const branches = [
@@ -167,9 +168,15 @@ export default function Home() {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8, delay: 0.1 }}
+              className="space-y-4"
             >
+              <ChristmasHeroBadge />
               <h1 className="text-5xl sm:text-7xl font-extrabold tracking-tight text-white uppercase">
-                CarVibes<span className="text-primary font-bold">.lk</span>
+                <span className="relative inline-block">
+                  <SantaHat className="absolute -top-3 -left-2 sm:-top-4 sm:-left-2.5 z-10 h-9 w-9 sm:h-12 sm:w-12 -rotate-12 pointer-events-none drop-shadow-lg" />
+                  C
+                </span>
+                arVibes<span className="text-primary font-bold">.lk</span>
               </h1>
             </motion.div>
 

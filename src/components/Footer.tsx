@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, MapPin } from "lucide-react";
+import { SantaHat } from "@/components/ChristmasTheme";
 import { WHATSAPP_LINKS, GOOGLE_MAPS_KOSGAMA_URL } from "@/constants/whatsapp";
 
 export default function Footer() {
@@ -12,14 +13,17 @@ export default function Footer() {
           {/* Logo & About */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center shrink-0 group">
-              <Image
-                src="/logo.png"
-                alt="CarVibes.lk Logo"
-                width={160}
-                height={46}
-                className="h-10 w-auto object-contain transition-transform group-hover:scale-[1.02]"
-                priority
-              />
+              <span className="relative inline-block">
+                <SantaHat className="absolute top-0 -left-0.5 z-10 h-5 w-5 -rotate-12 pointer-events-none drop-shadow-md" />
+                <Image
+                  src="/logo.png"
+                  alt="CarVibes.lk Logo"
+                  width={160}
+                  height={46}
+                  className="h-10 w-auto object-contain transition-transform group-hover:scale-[1.02]"
+                  priority
+                />
+              </span>
             </Link>
             <p className="text-sm text-gray-500 leading-relaxed">
               Sri Lanka&apos;s premier professional car detailing & auto care service. Experience luxury detailing perfected to perfection.
