@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Briefcase, ChevronRight } from "lucide-react";
+import { SantaHat } from "@/components/ChristmasTheme";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -53,14 +54,17 @@ export default function Navbar() {
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
           <Link href="/" onClick={handleLogoClick} className="flex items-center shrink-0 group">
-            <Image
-              src="/logo.png"
-              alt="CarVibes.lk Logo"
-              width={210}
-              height={60}
-              className="h-[60px] w-auto object-contain transition-transform group-hover:scale-[1.02]"
-              priority
-            />
+            <span className="relative inline-block">
+              <SantaHat className="absolute top-0 -left-1 z-10 h-7 w-7 -rotate-12 pointer-events-none drop-shadow-md" />
+              <Image
+                src="/logo.png"
+                alt="CarVibes.lk Logo"
+                width={210}
+                height={60}
+                className="h-[60px] w-auto object-contain transition-transform group-hover:scale-[1.02]"
+                priority
+              />
+            </span>
           </Link>
 
           {/* Desktop Navigation */}

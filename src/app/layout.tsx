@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SmoothScroll from "@/components/SmoothScroll";
+import { ChristmasBanner, ChristmasSnowfall } from "@/components/ChristmasTheme";
 import { Analytics } from "@vercel/analytics/react";
 
 export const metadata: Metadata = {
@@ -68,6 +69,8 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body className="antialiased min-h-screen flex flex-col justify-between">
         <SmoothScroll />
+        <ChristmasSnowfall />
+        <ChristmasBanner />
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />
